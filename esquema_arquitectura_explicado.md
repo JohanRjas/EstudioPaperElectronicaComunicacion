@@ -7,7 +7,7 @@
 Todo lo que está dentro del recuadro "This Work" va dentro del chip, y lo que está fuera son componentes externos. Arriba está el **receptor**, abajo el **transmisor** y a la derecha la **banda base**, que comparten los dos. La línea gruesa gris es el **LO**, que sale del LOGEN y llega a todos los mezcladores.
 
 ---
-
+---
 ## Fuera del chip (izquierda)
 
 - **Antena y TRx SW:** conmutador que conecta la antena al receptor o al transmisor. Como el sistema es TDD, nunca se transmite y se recibe a la vez.
